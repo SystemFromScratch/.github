@@ -46,6 +46,7 @@ The same engineering standard we bring to client firmware, published in the open
 | [**Baton-C**](https://antonvynohradov.github.io/Baton-C/) | Deterministic master/slave bus over a single-wire UART or RS-485 |
 | [**ISOTP-C**](https://antonvynohradov.github.io/isotp-c/) | ISO-TP (ISO 15765-2) transport over CAN |
 | [**DXL2-C**](https://antonvynohradov.github.io/DXL2-C/) | ROBOTIS DYNAMIXEL Protocol 2.0 |
+| [**DYNAMIXEL-X430-Control-Table-Emulator**](https://antonvynohradov.github.io/DYNAMIXEL-X430-Control-Table-Emulator/) | Makes any stepper or BLDC motor answer the bus as a DYNAMIXEL X430 |
 | [**Stepper-C**](https://antonvynohradov.github.io/Stepper-C/) | Stepper motor control with sensorless stall detection |
 
 Each release ships with a static library, a MISRA report and a printable PDF user manual. See all [projects](https://SystemFromScratch.com/projects.html) and [articles](https://SystemFromScratch.com/articles.html).
