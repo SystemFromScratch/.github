@@ -1,60 +1,58 @@
 <p align="center">
-  <a href="https://SystemFromScratch.com/"><img src="logo.svg" alt="SystemFromScratch® logo" width="380"/></a>
+  <a href="https://systemfromscratch.com/"><img src="logo.svg" alt="SystemFromScratch® logo" width="380"/></a>
 </p>
 
-<h1 align="center">Embedded systems built from scratch</h1>
+<h1 align="center">Embedded firmware for product teams</h1>
 
 <p align="center">
-  We develop reliable, secure, high-performance embedded software for connected products:<br/>
-  from bare metal to Linux, MISRA-compliant and ready for the EU Cyber Resilience Act.
+  SystemFromScratch® is the company of <a href="https://github.com/AntonVynohradov">Anton Vynohradov</a>, a senior embedded software engineer.<br/>
+  He joins product teams on B2B contracts and builds open-source embedded components.
 </p>
 
 <p align="center">
-  <a href="https://SystemFromScratch.com/"><img src="https://img.shields.io/badge/Website-050b16?style=for-the-badge&logo=googlechrome&logoColor=2f8cff" alt="Website"/></a>
-  <a href="mailto:contact@systemfromscratch.com?subject=Project%20inquiry"><img src="https://img.shields.io/badge/Email-Get_in_touch-1d5fbf?style=for-the-badge" alt="Email"/></a>
-  <a href="https://SystemFromScratch.com/projects.html"><img src="https://img.shields.io/badge/Projects-1b3358?style=for-the-badge" alt="Projects"/></a>
-  <a href="https://SystemFromScratch.com/articles.html"><img src="https://img.shields.io/badge/Articles-1b3358?style=for-the-badge" alt="Articles"/></a>
+  <a href="https://systemfromscratch.com/#contact"><img src="https://img.shields.io/badge/Let's_talk-Request_a_call-1d5fbf?style=for-the-badge" alt="Request a call"/></a>
+  <a href="https://systemfromscratch.com/"><img src="https://img.shields.io/badge/Website-050b16?style=for-the-badge&logo=googlechrome&logoColor=2f8cff" alt="Website"/></a>
+  <a href="https://systemfromscratch.com/projects.html"><img src="https://img.shields.io/badge/Projects-1b3358?style=for-the-badge" alt="Projects"/></a>
+  <a href="https://systemfromscratch.com/articles.html"><img src="https://img.shields.io/badge/Articles-1b3358?style=for-the-badge" alt="Articles"/></a>
 </p>
 
 ---
 
-## What we do
+## Client work
 
-From the first board on the bench to a secure, maintainable product in the field: one partner for firmware, platform software and compliance, with specialist engineers joining when your project needs them.
+Firmware for ARM Cortex-M and 8-bit MCUs · RTOS · bootloaders and OTA updates · drivers and protocols · board bring-up · MISRA C:2012, tests and CI.
 
-| Service | What you get |
-| --- | --- |
-| **Embedded Software Development** | Bare-metal, RTOS and Linux application firmware in C/C++, including OTA. |
-| **BSP & Device Drivers** | Board support packages, bootloaders and low-level drivers for MCUs, SoCs, FPGAs and custom hardware. |
-| **RTOS & Embedded Linux** | Zephyr, FreeRTOS and Embedded Linux (Yocto, Buildroot): porting, integration and reproducible builds. |
-| **Hardware Bring-up & Integration** | Firmware side of first boot, validation and production support. Hardware design through our partner engineers. |
-| **Cybersecurity & CRA Readiness** | Secure boot, firmware integrity, threat modelling and a secure development lifecycle for the EU Cyber Resilience Act. |
-| **Compliance & Consulting** | MISRA C/C++, static analysis, code and architecture reviews and long-term technical advisory. |
+Full-time B2B or a defined project. On-site in Wrocław, Poland, or remote across the EU with agreed office visits. [See how it works](https://systemfromscratch.com/#process)
 
-## Is your firmware ready for the CRA?
+## SmartManipulator-X: a robot arm in three projects
 
-The CRA's vulnerability reporting obligations have applied since **11 September 2026**, and the full requirements apply from **11 December 2027**. We review your current firmware, show you where the gaps are and help you close them.
-👉 [Ask for a CRA gap review](mailto:contact@systemfromscratch.com?subject=CRA%20gap%20review)
+From motor current to motion planning, built in the open in this organization.
 
-## Open-source libraries you can audit line by line
+| Project | What it does | Status |
+| --- | --- | --- |
+| [**Doppelstep**](https://github.com/SystemFromScratch/sfs-doppelstep) | Zephyr firmware that makes an STM32 board and a low-cost stepper answer like a DYNAMIXEL smart servo. | Turns a real motor on the bench |
+| [**Robot PC**](https://github.com/SystemFromScratch/sfs-smartmanipulator-x-robot) | The unchanged ROBOTIS software on ROS 2, in Docker, built for a Raspberry Pi CM4. | Runs in simulation |
+| [**Operator PC**](https://github.com/SystemFromScratch/sfs-smartmanipulator-x-operator) | Motion planning in MoveIt 2 and RViz2. | Runs in simulation |
 
-The same engineering standard we bring to client firmware, published in the open:
-**MISRA C:2012, 0 violations** · **100 % line and branch coverage** · **cross-checked against an independent Python twin** · **C11, no heap, no RTOS, measured stack**.
+Next: the drives on the real arm. [Read the case study](https://systemfromscratch.com/robot.html) · [Learn robotics with the kit](https://systemfromscratch.com/learn.html)
+
+## Open-source libraries
+
+Each library ships with its MISRA report, test coverage and a PDF manual:
+**0 MISRA C:2012 violations (Cppcheck)** · **100 % line and branch coverage** · **C11, no heap, no RTOS required**.
 
 | Library | What it does |
 | --- | --- |
-| [**Baton-C**](https://antonvynohradov.github.io/Baton-C/) | Deterministic master/slave bus over a single-wire UART or RS-485 |
-| [**ISOTP-C**](https://antonvynohradov.github.io/isotp-c/) | ISO-TP (ISO 15765-2) transport over CAN |
-| [**DXL2-C**](https://antonvynohradov.github.io/DXL2-C/) | ROBOTIS DYNAMIXEL Protocol 2.0 |
-| [**DYNAMIXEL-X430-Control-Table-Emulator**](https://antonvynohradov.github.io/DYNAMIXEL-X430-Control-Table-Emulator/) | Makes any stepper or BLDC motor answer the bus as a DYNAMIXEL X430 |
-| [**Stepper-C**](https://antonvynohradov.github.io/Stepper-C/) | Stepper motor control with sensorless stall detection |
+| [**ISOTP-C**](https://antonvynohradov.github.io/isotp-c/) | Long messages over CAN (ISO 15765-2) for vehicle diagnostics and firmware updates. |
+| [**Baton-C**](https://antonvynohradov.github.io/Baton-C/) | Several microcontrollers on one UART or RS-485 line, with every loss reported. |
+| [**Stepper-C**](https://antonvynohradov.github.io/Stepper-C/) | Stepper motor control that detects a stall without extra sensors. |
+| [**DXL2-C**](https://antonvynohradov.github.io/DXL2-C/) | DYNAMIXEL Protocol 2.0 in portable C. |
+| [**X430 emulator**](https://antonvynohradov.github.io/DYNAMIXEL-X430-Control-Table-Emulator/) | Makes any motor answer as a DYNAMIXEL X430 servo. |
 
-Each release ships with a static library, a MISRA report and a printable PDF user manual. See all [projects](https://SystemFromScratch.com/projects.html) and [articles](https://SystemFromScratch.com/articles.html).
+## Let's talk
 
-## Have a project in mind?
+It starts with a 30-minute call about your product, your team and the gap you need to fill.
 
-Tell us about your product, timeline and constraints. We can start with a short call or a fixed-scope code, MISRA or CRA review of your existing firmware.
+📩 **[Request a call](https://systemfromscratch.com/#contact)** · **[contact@systemfromscratch.com](mailto:contact@systemfromscratch.com?subject=Call%20request)** · **[LinkedIn](https://www.linkedin.com/in/vynohradov)**
 
-📩 **[contact@systemfromscratch.com](mailto:contact@systemfromscratch.com?subject=Project%20inquiry)** · 🌐 **[SystemFromScratch.com](https://SystemFromScratch.com/)** · 📍 Poland, remote worldwide
-
-<sub>Founded by <a href="https://github.com/AntonVynohradov">Anton Vynohradov</a>. SystemFromScratch® is a registered trademark.</sub>
+<sub>SystemFromScratch® is a registered trademark. DYNAMIXEL and ROBOTIS are trademarks of ROBOTIS Co., Ltd.; these projects are not affiliated with or endorsed by ROBOTIS.</sub>
