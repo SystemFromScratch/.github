@@ -36,6 +36,10 @@ From motor current to motion planning, built in the open in this organization.
 
 Next: the drives on the real arm. [Read the case study](https://systemfromscratch.com/robot.html) · [Learn robotics with the kit](https://systemfromscratch.com/learn.html)
 
+## Zephyr RTOS contributor
+
+Anton added support for the Microchip SmartFusion2 SoC (Cortex-M3) to the main branch of Zephyr: the SoC, its clock driver and two boards, released in **Zephyr 4.5**. He is listed there as a collaborator for the platform. [SoC commit](https://github.com/zephyrproject-rtos/zephyr/commit/b13525f01bff2f194ef945aed2e13a9d9de2a501) · [Board documentation](https://docs.zephyrproject.org/latest/boards/microchip/m2s010_mkr_kit/doc/index.html)
+
 ## Open-source libraries
 
 Each library ships with its MISRA report, test coverage and a PDF manual:
