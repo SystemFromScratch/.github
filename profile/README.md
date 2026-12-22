@@ -43,9 +43,9 @@ Each library ships with its MISRA report, test coverage and a PDF manual:
 
 | Library | What it does |
 | --- | --- |
-| [**ISOTP-C**](https://antonvynohradov.github.io/isotp-c/) | Long messages over CAN (ISO 15765-2) for vehicle diagnostics and firmware updates. |
+| [**ISOTP-C**](https://antonvynohradov.github.io/isotp-c/) | Long messages over CAN (ISO 15765-2) for vehicle diagnostics and firmware updates. Started as a fork of [isotp-c](https://github.com/SimonCahill/isotp-c) by Li Shen and Simon Cahill, rewritten in version 2. |
 | [**Baton-C**](https://antonvynohradov.github.io/Baton-C/) | Several microcontrollers on one UART or RS-485 line, with every loss reported. |
-| [**Stepper-C**](https://antonvynohradov.github.io/Stepper-C/) | Stepper motor control that detects a stall without extra sensors. |
+| [**Stepper-C**](https://antonvynohradov.github.io/Stepper-C/) | Closed-loop current control for stepper motors. It turns the real motor in Doppelstep. |
 | [**DXL2-C**](https://antonvynohradov.github.io/DXL2-C/) | DYNAMIXEL Protocol 2.0 in portable C. |
 | [**X430 emulator**](https://antonvynohradov.github.io/DYNAMIXEL-X430-Control-Table-Emulator/) | Makes any motor answer as a DYNAMIXEL X430 servo. |
 
